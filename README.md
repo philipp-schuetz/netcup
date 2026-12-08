@@ -28,7 +28,7 @@ The action only reads the cached feed; it never logs into CCP or generates codes
 The current catalog keeps G12.5 and NUE identities separate from retired variants.
 
 <!-- voucher-codes:start -->
-_Last code update: **2026-12-06 20:44 UTC**_
+_Last code update: **2026-12-08 02:21 UTC**_
 
 | Product | Available voucher codes |
 | :-- | :-- |
@@ -42,7 +42,7 @@ _Last code update: **2026-12-06 20:44 UTC**_
 | [**Webhosting 2000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-2000-vie-iv#webhosting-2000-nue-iv)<br><sub>webhosting-2000-nue</sub> | <code>5207nc17927668911</code><br><code>5207nc17927668912</code><br><code>5207nc17927668913</code><br><code>5207nc17927668914</code><br><code>5207nc17927668915</code><br><code>5207nc17963317860</code> |
 | [**Webhosting 4000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-4000-vie-iv#webhosting-4000-nue-iv)<br><sub>webhosting-4000-nue</sub> | <code>5208nc17938259080</code><br><code>5208nc17938969880</code><br><code>5208nc17947483090</code><br><code>5208nc17949856900</code><br><code>5208nc17954245950</code><br><code>5208nc17954245951</code> |
 | [**Webhosting 8000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-8000-vie-iv#webhosting-8000-nue-iv)<br><sub>webhosting-8000-nue</sub> | <code>5209nc17927668911</code><br><code>5209nc17927668912</code><br><code>5209nc17927668913</code><br><code>5209nc17927668914</code><br><code>5209nc17927668915</code><br><code>5209nc17954245950</code> |
-| [**Webhosting 2000 NUE 1M**](https://www.netcup.com/de/hosting/webhosting/webhosting-2000-30prozent-rabatt-nue-1m)<br><sub>webhosting-2000-nue-1m</sub> | <code>6920nc17945207050</code><br><code>6920nc17945941410</code><br><code>6920nc17957078150</code> |
+| [**Webhosting 2000 NUE 1M**](https://www.netcup.com/de/hosting/webhosting/webhosting-2000-30prozent-rabatt-nue-1m)<br><sub>webhosting-2000-nue-1m</sub> | <code>6920nc17945941410</code><br><code>6920nc17957078150</code><br><code>6920nc17966697950</code> |
 <!-- voucher-codes:end -->
 
 ## Requirements
