@@ -28,12 +28,12 @@ The action only reads the cached feed; it never logs into CCP or generates codes
 The current catalog keeps G12.5 and NUE identities separate from retired variants.
 
 <!-- voucher-codes:start -->
-_Last code update: **2026-12-17 22:16 UTC**_
+_Last code update: **2026-12-18 13:03 UTC**_
 
 | Product | Available voucher codes |
 | :-- | :-- |
-| [**RS 1000 G12.5**](https://www.netcup.com/en/server/root-server/rs-1000-g12.5-iv-24m-eu#rs-1000-g12.5-iv-12m-eu)<br><sub>root-1000-g12-5</sub> | <code>6874nc17961136510</code><br><code>6874nc17970165920</code><br><code>6874nc17973774360</code><br><code>6874nc17974198750</code><br><code>6874nc17974207780</code><br><code>6874nc17974749330</code> |
-| [**RS 2000 G12.5**](https://www.netcup.com/en/server/root-server/rs-2000-g12.5-iv-24m-eu#rs-2000-g12.5-iv-12m-eu)<br><sub>root-2000-g12-5</sub> | <code>6875nc17954589771</code><br><code>6875nc17954589772</code><br><code>6875nc17957510620</code><br><code>6875nc17957510621</code><br><code>6875nc17958717270</code><br><code>6875nc17961965010</code> |
+| [**RS 1000 G12.5**](https://www.netcup.com/en/server/root-server/rs-1000-g12.5-iv-24m-eu#rs-1000-g12.5-iv-12m-eu)<br><sub>root-1000-g12-5</sub> | <code>6874nc17961136510</code><br><code>6874nc17973774360</code><br><code>6874nc17974198750</code><br><code>6874nc17974207780</code><br><code>6874nc17974749330</code><br><code>6874nc17975877810</code> |
+| [**RS 2000 G12.5**](https://www.netcup.com/en/server/root-server/rs-2000-g12.5-iv-24m-eu#rs-2000-g12.5-iv-12m-eu)<br><sub>root-2000-g12-5</sub> | <code>6875nc17954589772</code><br><code>6875nc17957510620</code><br><code>6875nc17957510621</code><br><code>6875nc17958717270</code><br><code>6875nc17961965010</code><br><code>6875nc17975895900</code> |
 | [**RS 8000 G12.5**](https://www.netcup.com/en/server/root-server/rs-8000-g12.5-iv-24m-eu#rs-8000-g12.5-iv-12m-eu)<br><sub>root-8000-g12-5</sub> | <code>6876nc17927725100</code><br><code>6876nc17927725101</code><br><code>6876nc17927725102</code><br><code>6876nc17927725103</code><br><code>6876nc17944078950</code><br><code>6876nc17960504010</code> |
 | [**VPS 1000 G12.5**](https://www.netcup.com/en/server/vps/vps-1000-g12.5-iv-24m-eu#vps-1000-g12.5-iv-12m-eu)<br><sub>vps-1000-g12-5</sub> | <code>6877nc17969843040</code><br><code>6877nc17971001370</code><br><code>6877nc17971968650</code><br><code>6877nc17972749620</code><br><code>6877nc17975263290</code><br><code>6877nc17975263291</code> |
 | [**VPS 2000 G12.5**](https://www.netcup.com/en/server/vps/vps-2000-g12.5-iv-24m-eu#vps-2000-g12.5-iv-12m-eu)<br><sub>vps-2000-g12-5</sub> | <code>6878nc17944078950</code><br><code>6878nc17944078951</code><br><code>6878nc17945950520</code><br><code>6878nc17954571760</code><br><code>6878nc17957510620</code><br><code>6878nc17968277980</code> |
