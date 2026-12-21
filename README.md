@@ -28,7 +28,7 @@ The action only reads the cached feed; it never logs into CCP or generates codes
 The current catalog keeps G12.5 and NUE identities separate from retired variants.
 
 <!-- voucher-codes:start -->
-_Last code update: **2026-12-20 21:47 UTC**_
+_Last code update: **2026-12-21 05:55 UTC**_
 
 | Product | Available voucher codes |
 | :-- | :-- |
@@ -40,7 +40,7 @@ _Last code update: **2026-12-20 21:47 UTC**_
 | [**VPS 4000 G12.5**](https://www.netcup.com/en/server/vps/vps-4000-g12.5-iv-24m-eu#vps-4000-g12.5-iv-12m-eu)<br><sub>vps-4000-g12-5</sub> | <code>6879nc17927725101</code><br><code>6879nc17927725102</code><br><code>6879nc17945197910</code><br><code>6879nc17946938120</code><br><code>6879nc17954571760</code><br><code>6879nc17970256120</code> |
 | [**VPS 8000 G12.5**](https://www.netcup.com/en/server/vps/vps-8000-g12.5-iv-24m-eu#vps-8000-g12.5-iv-12m-eu)<br><sub>vps-8000-g12-5</sub> | <code>6880nc17927725101</code><br><code>6880nc17927725103</code><br><code>6880nc17930214850</code><br><code>6880nc17970256120</code><br><code>6880nc17970265150</code><br><code>6880nc17970274200</code> |
 | [**Webhosting 2000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-2000-vie-iv#webhosting-2000-nue-iv)<br><sub>webhosting-2000-nue</sub> | <code>5207nc17927668911</code><br><code>5207nc17927668912</code><br><code>5207nc17927668914</code><br><code>5207nc17963317860</code><br><code>5207nc17972824740</code><br><code>5207nc17975407930</code> |
-| [**Webhosting 4000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-4000-vie-iv#webhosting-4000-nue-iv)<br><sub>webhosting-4000-nue</sub> | <code>5208nc17938259080</code><br><code>5208nc17938969880</code><br><code>5208nc17947483090</code><br><code>5208nc17954245950</code><br><code>5208nc17954245951</code><br><code>5208nc17975281350</code> |
+| [**Webhosting 4000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-4000-vie-iv#webhosting-4000-nue-iv)<br><sub>webhosting-4000-nue</sub> | <code>5208nc17938259080</code><br><code>5208nc17947483090</code><br><code>5208nc17954245950</code><br><code>5208nc17954245951</code><br><code>5208nc17975281350</code><br><code>5208nc17978158340</code> |
 | [**Webhosting 8000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-8000-vie-iv#webhosting-8000-nue-iv)<br><sub>webhosting-8000-nue</sub> | <code>5209nc17927668912</code><br><code>5209nc17927668913</code><br><code>5209nc17927668914</code><br><code>5209nc17927668915</code><br><code>5209nc17954245950</code><br><code>5209nc17971986780</code> |
 | [**Webhosting 2000 NUE 1M**](https://www.netcup.com/de/hosting/webhosting/webhosting-2000-30prozent-rabatt-nue-1m)<br><sub>webhosting-2000-nue-1m</sub> | <code>6920nc17976901010</code><br><code>6920nc17977806460</code><br><code>6920nc17977860600</code> |
 <!-- voucher-codes:end -->
