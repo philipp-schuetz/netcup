@@ -28,11 +28,11 @@ The action only reads the cached feed; it never logs into CCP or generates codes
 The current catalog keeps G12.5 and NUE identities separate from retired variants.
 
 <!-- voucher-codes:start -->
-_Last code update: **2026-12-27 06:05 UTC**_
+_Last code update: **2026-12-27 22:30 UTC**_
 
 | Product | Available voucher codes |
 | :-- | :-- |
-| [**RS 1000 G12.5**](https://www.netcup.com/en/server/root-server/rs-1000-g12.5-iv-24m-eu#rs-1000-g12.5-iv-12m-eu)<br><sub>root-1000-g12-5</sub> | <code>6874nc17974749330</code><br><code>6874nc17977869630</code><br><code>6874nc17978600380</code><br><code>6874nc17978756850</code><br><code>6874nc17979331250</code><br><code>6874nc17979565590</code> |
+| [**RS 1000 G12.5**](https://www.netcup.com/en/server/root-server/rs-1000-g12.5-iv-24m-eu#rs-1000-g12.5-iv-12m-eu)<br><sub>root-1000-g12-5</sub> | <code>6874nc17979331250</code><br><code>6874nc17984086300</code><br><code>6874nc17984086301</code><br><code>6874nc17984086302</code><br><code>6874nc17984086303</code><br><code>6874nc17984086304</code> |
 | [**RS 2000 G12.5**](https://www.netcup.com/en/server/root-server/rs-2000-g12.5-iv-24m-eu#rs-2000-g12.5-iv-12m-eu)<br><sub>root-2000-g12-5</sub> | <code>6875nc17957510620</code><br><code>6875nc17957510621</code><br><code>6875nc17958717270</code><br><code>6875nc17961965010</code><br><code>6875nc17979520470</code><br><code>6875nc17980433220</code> |
 | [**RS 8000 G12.5**](https://www.netcup.com/en/server/root-server/rs-8000-g12.5-iv-24m-eu#rs-8000-g12.5-iv-12m-eu)<br><sub>root-8000-g12-5</sub> | <code>6876nc17927725100</code><br><code>6876nc17927725101</code><br><code>6876nc17927725102</code><br><code>6876nc17927725103</code><br><code>6876nc17944078950</code><br><code>6876nc17960504010</code> |
 | [**VPS 1000 G12.5**](https://www.netcup.com/en/server/vps/vps-1000-g12.5-iv-24m-eu#vps-1000-g12.5-iv-12m-eu)<br><sub>vps-1000-g12-5</sub> | <code>6877nc17972749620</code><br><code>6877nc17975263290</code><br><code>6877nc17978447160</code><br><code>6877nc17980144030</code><br><code>6877nc17980144031</code><br><code>6877nc17983402270</code> |
