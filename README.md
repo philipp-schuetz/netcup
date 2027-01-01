@@ -28,11 +28,11 @@ The action only reads the cached feed; it never logs into CCP or generates codes
 The current catalog keeps G12.5 and NUE identities separate from retired variants.
 
 <!-- voucher-codes:start -->
-_Last code update: **2027-01-01 07:18 UTC**_
+_Last code update: **2027-01-01 20:08 UTC**_
 
 | Product | Available voucher codes |
 | :-- | :-- |
-| [**RS 1000 G12.5**](https://www.netcup.com/en/server/root-server/rs-1000-g12.5-iv-24m-eu#rs-1000-g12.5-iv-12m-eu)<br><sub>root-1000-g12-5</sub> | <code>6874nc17984086302</code><br><code>6874nc17984086303</code><br><code>6874nc17984086304</code><br><code>6874nc17987200310</code><br><code>6874nc17987209350</code><br><code>6874nc17987747810</code> |
+| [**RS 1000 G12.5**](https://www.netcup.com/en/server/root-server/rs-1000-g12.5-iv-24m-eu#rs-1000-g12.5-iv-12m-eu)<br><sub>root-1000-g12-5</sub> | <code>6874nc17984086303</code><br><code>6874nc17984086304</code><br><code>6874nc17987200310</code><br><code>6874nc17987209350</code><br><code>6874nc17987747810</code><br><code>6874nc17988180530</code> |
 | [**RS 2000 G12.5**](https://www.netcup.com/en/server/root-server/rs-2000-g12.5-iv-24m-eu#rs-2000-g12.5-iv-12m-eu)<br><sub>root-2000-g12-5</sub> | <code>6875nc17958717270</code><br><code>6875nc17961965010</code><br><code>6875nc17980433220</code><br><code>6875nc17984560370</code><br><code>6875nc17984560371</code><br><code>6875nc17987420230</code> |
 | [**RS 8000 G12.5**](https://www.netcup.com/en/server/root-server/rs-8000-g12.5-iv-24m-eu#rs-8000-g12.5-iv-12m-eu)<br><sub>root-8000-g12-5</sub> | <code>6876nc17927725100</code><br><code>6876nc17927725101</code><br><code>6876nc17927725102</code><br><code>6876nc17927725103</code><br><code>6876nc17944078950</code><br><code>6876nc17960504010</code> |
 | [**VPS 1000 G12.5**](https://www.netcup.com/en/server/vps/vps-1000-g12.5-iv-24m-eu#vps-1000-g12.5-iv-12m-eu)<br><sub>vps-1000-g12-5</sub> | <code>6877nc17975263290</code><br><code>6877nc17978447160</code><br><code>6877nc17980144030</code><br><code>6877nc17980144031</code><br><code>6877nc17983402270</code><br><code>6877nc17986556830</code> |
@@ -42,7 +42,7 @@ _Last code update: **2027-01-01 07:18 UTC**_
 | [**Webhosting 2000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-2000-vie-iv#webhosting-2000-nue-iv)<br><sub>webhosting-2000-nue</sub> | <code>5207nc17978558320</code><br><code>5207nc17978558321</code><br><code>5207nc17978702640</code><br><code>5207nc17978991710</code><br><code>5207nc17979253140</code><br><code>5207nc17980589780</code> |
 | [**Webhosting 4000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-4000-vie-iv#webhosting-4000-nue-iv)<br><sub>webhosting-4000-nue</sub> | <code>5208nc17947483090</code><br><code>5208nc17954245951</code><br><code>5208nc17975281350</code><br><code>5208nc17978158340</code><br><code>5208nc17978765900</code><br><code>5208nc17978765901</code> |
 | [**Webhosting 8000 NUE**](https://www.netcup.com/en/hosting/web-hosting/webhosting-8000-vie-iv#webhosting-8000-nue-iv)<br><sub>webhosting-8000-nue</sub> | <code>5209nc17927668912</code><br><code>5209nc17927668913</code><br><code>5209nc17927668914</code><br><code>5209nc17927668915</code><br><code>5209nc17954245950</code><br><code>5209nc17971986780</code> |
-| [**Webhosting 2000 NUE 1M**](https://www.netcup.com/de/hosting/webhosting/webhosting-2000-30prozent-rabatt-nue-1m)<br><sub>webhosting-2000-nue-1m</sub> | <code>6920nc17979490420</code><br><code>6920nc17984740430</code><br><code>6920nc17987299880</code> |
+| [**Webhosting 2000 NUE 1M**](https://www.netcup.com/de/hosting/webhosting/webhosting-2000-30prozent-rabatt-nue-1m)<br><sub>webhosting-2000-nue-1m</sub> | <code>6920nc17984740430</code><br><code>6920nc17988027230</code><br><code>6920nc17988315830</code> |
 <!-- voucher-codes:end -->
 
 ## Requirements
